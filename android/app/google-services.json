@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1041202090729",
+    "project_id": "recycle-muscat-app",
+    "storage_bucket": "recycle-muscat-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1041202090729:android:cc587e042ee264feb05678",
+        "android_client_info": {
+          "package_name": "com.recycleMuscat.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "REMOVED"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
