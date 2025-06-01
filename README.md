@@ -1,16 +1,19 @@
-# recycle_muscat_app_flutter
+♻️ **Recycle Muscat - Flutter App**  Muscat Recycles is a comprehensive Flutter application designed to promote recycling and environmental awareness in Muscat. It features barcode scanning for recyclability checks, user profiles with activity tracking, an admin panel for content management, and educational resources. Built with Firebase, this app offers a seamless experience for users to learn, track, and contribute to a greener environment.
 
-A new Flutter project.
+**Key Features:**
+- **Barcode Scanning**: Instantly check if an item is recyclable.
+- **Dynamic User Profiles**: Track recycling stats, CO₂ saved, and earn achievements.
+- **Admin Panel**: Manage users, learning materials, and recycle points.
+- **Educational Content**: Learn about waste sorting and environmental tips.
+- **Firebase Integration**: Real-time data synchronization.
+- **Interactive UI**: Engaging image sliders and intuitive navigation.
 
-## Getting Started
+**Tech Stack:**
+- Flutter & Dart
+- Firebase (Authentication, Firestore, Storage)
+- `mobile_scanner` for barcode scanning
+- `smooth_page_indicator` for image sliders
+- Provider for state management
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+!
+This project aims to simplify recycling for Muscat residents and encourage sustainable practices through technology.
